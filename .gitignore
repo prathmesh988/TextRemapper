@@ -15,7 +15,6 @@ dist-ssr
 build
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -24,3 +23,4 @@ build
 *.njsproj
 *.sln
 *.sw?
+config.bat
